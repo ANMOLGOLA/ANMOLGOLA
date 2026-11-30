@@ -329,8 +329,12 @@ Exploring intelligent content generation and AI-assisted creative workflows.
 <h2 align="center">◈ CONTRIBUTION ACTIVITY</h2>
 
 <div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ANMOLGOLA&bg_color=0D1117&color=22D3EE&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=Anmol's%20Contribution%20Graph" />
+<a href="https://github.com/ANMOLGOLA/ANMOLGOLA">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=ANMOLGOLA&bg_color=0D1117&color=22D3EE&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=ANMOL%20GOLA%20CONTRIBUTION%20ACTIVITY&cache_seconds=3600"
+    alt="GitHub contribution activity"
+  />
+</a>
 
 </div>
 
