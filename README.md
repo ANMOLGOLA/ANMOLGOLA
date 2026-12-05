@@ -42,6 +42,14 @@
     <source media="(prefers-color-scheme: light)" srcset="./assets/mission-panel.svg" />
     <img src="./assets/mission-panel.svg" width="100%" alt="Hello! I'm Anmol Gola, a B.Tech Computer Science student specialising in Artificial Intelligence and Machine Learning. I enjoy building technology-driven solutions, experimenting with emerging AI technologies, exploring cloud platforms, and developing applications that solve real-world problems. My journey combines engineering, experimentation, and curiosity: always learning, always building." />
   </picture>
+
+  <br /><br />
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-orbit.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/neural-orbit.svg" />
+    <img src="./assets/neural-orbit.svg" width="100%" alt="Live AI Neural Engine and Orbital Radar Telemetry" />
+  </picture>
 </div>
 
 <picture>

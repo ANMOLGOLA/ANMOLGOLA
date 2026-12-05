@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 166" width="1000" height="166" role="img" aria-label="Live AI Neural Engine and Orbital Radar Telemetry">
+  <title>Neural Orbit Observatory — Live AI Telemetry</title>
+  <defs>
+    <linearGradient id="obsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050918"/>
+      <stop offset="50%" stop-color="#0A1128"/>
+      <stop offset="100%" stop-color="#0E1734"/>
+    </linearGradient>
+
+    <linearGradient id="obsBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <linearGradient id="radarSweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="waveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+
+    <clipPath id="obsClip">
+      <rect x="1" y="1" width="998" height="164" rx="14"/>
+    </clipPath>
+
+    <clipPath id="waveClip">
+      <rect x="752" y="54" width="214" height="62" rx="6"/>
+    </clipPath>
+
+    <style>
+      .waveSlide {
+        animation: slideWave 4s linear infinite;
+      }
+      @keyframes slideWave {
+        from { transform: translateX(0); }
+        to   { transform: translateX(-120px); }
+      }
+      .blip {
+        animation: blipPulse 3s ease-in-out infinite;
+      }
+      @keyframes blipPulse {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#obsClip)">
+    <rect width="1000" height="166" fill="url(#obsBg)"/>
+
+    <!-- Subtle Vertical Dividers -->
+    <line x1="252" y1="22" x2="252" y2="144" stroke="#1E293B" stroke-width="1"/>
+    <line x1="726" y1="22" x2="726" y2="144" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- LEFT MODULE: ORBITAL RADAR SWEEP -->
+    <g>
+      <text x="28" y="30" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#22D3EE">ORBITAL RADAR</text>
+
+      <g transform="translate(88 94)">
+        <circle r="48" fill="#060D21" stroke="#1E3A5F" stroke-width="1"/>
+        <circle r="32" fill="none" stroke="#1E3A5F" stroke-width="0.8" stroke-dasharray="2 3"/>
+        <circle r="16" fill="none" stroke="#1E3A5F" stroke-width="0.8"/>
+        <line x1="-48" y1="0" x2="48" y2="0" stroke="#1E3A5F" stroke-width="0.7"/>
+        <line x1="0" y1="-48" x2="0" y2="48" stroke="#1E3A5F" stroke-width="0.7"/>
+
+        <!-- Rotating Sweep Sector -->
+        <g>
+          <path d="M 0,0 L 48,0 A 48,48 0 0,0 34,-34 Z" fill="url(#radarSweep)"/>
+          <line x1="0" y1="0" x2="48" y2="0" stroke="#22D3EE" stroke-width="1.3"/>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
+        </g>
+
+        <!-- Radar Blips -->
+        <circle class="blip" cx="22" cy="-16" r="2.6" fill="#22D3EE"/>
+        <circle class="blip" cx="-18" cy="24" r="2.4" fill="#A78BFA"/>
+        <circle class="blip" cx="12" cy="28" r="2.2" fill="#60A5FA"/>
+        <circle r="2.8" fill="#F8FAFC"/>
+      </g>
+
+      <g font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5">
+        <text x="154" y="72" fill="#94A3B8">SCAN: 360°</text>
+        <text x="154" y="94" fill="#22D3EE">AI   ● LOCK</text>
+        <text x="154" y="114" fill="#A78BFA">ML   ● LOCK</text>
+        <text x="154" y="134" fill="#60A5FA">CLD  ● LOCK</text>
+      </g>
+    </g>
+
+    <!-- CENTER MODULE: LIVE FIRING NEURAL NETWORK -->
+    <g>
+      <text x="489" y="30" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="2" fill="#A78BFA">NEURAL INFERENCE ENGINE  //  SIGNAL FLOW</text>
+
+      <!-- Synaptic Connections -->
+      <g stroke="#334155" stroke-width="1.1" fill="none" opacity="0.7">
+        <path id="syn1" d="M 308,60 L 424,52 L 552,66 L 670,88"/>
+        <path id="syn2" d="M 308,92 L 424,88 L 552,114 L 670,88"/>
+        <path id="syn3" d="M 308,124 L 424,124 L 552,66 L 670,88"/>
+        <path id="syn4" d="M 308,60 L 424,88 L 552,66"/>
+        <path id="syn5" d="M 308,92 L 424,52 L 552,114"/>
+        <path id="syn6" d="M 308,124 L 424,88 L 552,114"/>
+        <line x1="308" y1="60" x2="424" y2="124"/>
+        <line x1="308" y1="124" x2="424" y2="52"/>
+        <line x1="424" y1="124" x2="552" y2="114"/>
+      </g>
+
+      <!-- Live Animated Signal Pulses Traveling Through Network -->
+      <circle r="3.8" fill="#22D3EE">
+        <animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#syn1"/></animateMotion>
+      </circle>
+      <circle r="3.6" fill="#A78BFA">
+        <animateMotion dur="4.1s" begin="0.8s" repeatCount="indefinite"><mpath href="#syn2"/></animateMotion>
+      </circle>
+      <circle r="3.6" fill="#60A5FA">
+        <animateMotion dur="3.7s" begin="1.6s" repeatCount="indefinite"><mpath href="#syn3"/></animateMotion>
+      </circle>
+      <circle r="3.0" fill="#F8FAFC">
+        <animateMotion dur="2.9s" begin="0.3s" repeatCount="indefinite"><mpath href="#syn4"/></animateMotion>
+      </circle>
+      <circle r="3.0" fill="#22D3EE">
+        <animateMotion dur="3.2s" begin="1.2s" repeatCount="indefinite"><mpath href="#syn5"/></animateMotion>
+      </circle>
+
+      <!-- Layer Nodes -->
+      <!-- Input Layer -->
+      <g fill="#0D1530" stroke="#22D3EE" stroke-width="1.8">
+        <circle cx="308" cy="60" r="7"/>
+        <circle cx="308" cy="92" r="7"/>
+        <circle cx="308" cy="124" r="7"/>
+      </g>
+      <!-- Hidden Layer 1 -->
+      <g fill="#0D1530" stroke="#7C3AED" stroke-width="1.8">
+        <circle cx="424" cy="52" r="7.5"/>
+        <circle cx="424" cy="88" r="7.5"/>
+        <circle cx="424" cy="124" r="7.5"/>
+      </g>
+      <!-- Hidden Layer 2 -->
+      <g fill="#0D1530" stroke="#2563EB" stroke-width="1.8">
+        <circle cx="552" cy="66" r="8"/>
+        <circle cx="552" cy="114" r="8"/>
+      </g>
+      <!-- Output Node -->
+      <circle cx="670" cy="88" r="14" fill="#22D3EE" opacity="0.16"/>
+      <circle cx="670" cy="88" r="9.5" fill="#0D1530" stroke="#22D3EE" stroke-width="2.2"/>
+      <circle cx="670" cy="88" r="3.5" fill="#F8FAFC"/>
+
+      <!-- Layer Captions -->
+      <g font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#64748B" text-anchor="middle">
+        <text x="308" y="148">DATA</text>
+        <text x="424" y="148">EMBED</text>
+        <text x="552" y="148">REASON</text>
+        <text x="670" y="148" fill="#22D3EE">SHIP</text>
+      </g>
+    </g>
+
+    <!-- RIGHT MODULE: TELEMETRY WAVEFORM -->
+    <g>
+      <text x="752" y="30" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#60A5FA">ORBITAL SIGNAL</text>
+
+      <rect x="752" y="48" width="214" height="68" rx="8" fill="#060D21" stroke="#1E293B" stroke-width="1"/>
+      <line x1="752" y1="82" x2="966" y2="82" stroke="#1E293B" stroke-width="0.7" stroke-dasharray="3 3"/>
+
+      <g clip-path="url(#waveClip)">
+        <path class="waveSlide" d="M 740,82 Q 770,56 800,82 T 860,82 T 920,82 T 980,82 T 1040,82 T 1100,82" fill="none" stroke="url(#waveStroke)" stroke-width="2.2" stroke-linecap="round"/>
+      </g>
+
+      <text x="752" y="138" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#94A3B8">VEL: 7.66 km/s</text>
+      <text x="966" y="138" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#22D3EE">SYNC 99.9%</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="998" height="164" rx="14" fill="none" stroke="url(#obsBorder)" stroke-width="1.2"/>
+</svg>
