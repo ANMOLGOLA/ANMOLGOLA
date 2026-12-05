@@ -65,12 +65,12 @@
   </thead>
   <tbody>
     <tr>
-      <td><strong>Navigation Systems</strong><br /><sub>Languages</sub></td>
+      <td><strong>Navigation Systems</strong><br /><sub>Languages &amp; Web</sub></td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,java,js,ts,html,css&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,cpp,java,js,ts,html,css&theme=light" />
-          <img src="https://skillicons.dev/icons?i=py,cpp,java,js,ts,html,css&theme=dark" height="40" alt="Python, C++, Java, JavaScript, TypeScript, HTML, CSS" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,java,c,js,html,css,react,nextjs,nodejs&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,c,js,html,css,react,nextjs,nodejs&theme=light" />
+          <img src="https://skillicons.dev/icons?i=py,java,c,js,html,css,react,nextjs,nodejs&theme=dark" height="40" alt="Python, Java, C, JavaScript, HTML, CSS, React, Next.js, Node.js" />
         </picture>
       </td>
     </tr>
@@ -78,21 +78,21 @@
       <td><strong>Propulsion</strong><br /><sub>ML &amp; AI Frameworks</sub></td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,fastapi&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,fastapi&theme=light" />
-          <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,fastapi&theme=dark" height="40" alt="PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,fastapi&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,fastapi&theme=light" />
+          <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,fastapi&theme=dark" height="40" alt="PyTorch, TensorFlow, scikit-learn, FastAPI" />
         </picture>
         <br />
-        <sub><code>NumPy</code> · <code>Pandas</code> · <code>Hugging Face</code> · <code>LangChain</code> · <code>[EDIT ME]</code></sub>
+        <sub><code>Transformers</code> · <code>Hugging Face</code> · <code>Pandas</code> · <code>NumPy</code> · <code>Generative AI</code></sub>
       </td>
     </tr>
     <tr>
       <td><strong>Orbital Infrastructure</strong><br /><sub>Cloud &amp; DevOps</sub></td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,githubactions,linux&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,githubactions,linux&theme=light" />
-          <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,githubactions,linux&theme=dark" height="40" alt="AWS, GCP, Azure, Docker, Kubernetes, GitHub Actions, Linux" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,gcp,azure,docker,vercel,linux&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,gcp,azure,docker,vercel,linux&theme=light" />
+          <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,vercel,linux&theme=dark" height="40" alt="AWS, GCP, Azure, Docker, Vercel, Linux" />
         </picture>
       </td>
     </tr>
@@ -100,9 +100,9 @@
       <td><strong>Ground Control</strong><br /><sub>Tools &amp; Databases</sub></td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,postgres,mongodb,firebase,postman&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,vscode,postgres,mongodb,firebase,postman&theme=light" />
-          <img src="https://skillicons.dev/icons?i=git,github,vscode,postgres,mongodb,firebase,postman&theme=dark" height="40" alt="Git, GitHub, VS Code, PostgreSQL, MongoDB, Firebase, Postman" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,git,github,vscode&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,git,github,vscode&theme=light" />
+          <img src="https://skillicons.dev/icons?i=postgres,git,github,vscode&theme=dark" height="40" alt="PostgreSQL, Git, GitHub, VS Code" />
         </picture>
       </td>
     </tr>
@@ -119,10 +119,10 @@
 
 | Mission | Objective | Tech Used | Status | Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **`[EDIT ME] Mission 01`** | `[EDIT ME] One-line summary of the AI/ML problem solved and measurable outcome.` | `Python`, `PyTorch`, `FastAPI` | `ACTIVE` | [[EDIT ME] Repo](https://github.com/EDIT_ME/EDIT_ME) |
-| **`[EDIT ME] Mission 02`** | `[EDIT ME] One-line summary of your full-stack or AI-powered web application.` | `TypeScript`, `Next.js`, `OpenAI` | `DEPLOYED` | [[EDIT ME] Repo](https://github.com/EDIT_ME/EDIT_ME) |
-| **`[EDIT ME] Mission 03`** | `[EDIT ME] One-line summary of your cloud, MLOps, or data pipeline project.` | `Docker`, `GCP`, `PostgreSQL` | `DEPLOYED` | [[EDIT ME] Repo](https://github.com/EDIT_ME/EDIT_ME) |
-| **`[EDIT ME] Mission 04`** | `[EDIT ME] One-line summary of an experimental research tool or hackathon build.` | `scikit-learn`, `OpenCV`, `Streamlit` | `IN ORBIT` | [[EDIT ME] Repo](https://github.com/EDIT_ME/EDIT_ME) |
+| **TraceMail** | AI-powered email fraud detection distinguishing legitimate emails, phishing, and spam using ML &amp; NLP. | `Python`, `PyTorch`, `Transformers`, `DistilBERT` | `ACTIVE` | [Explore](https://github.com/ANMOLGOLA?tab=repositories) |
+| **BhaktiPath** | Spiritual tourism platform for Mathura &amp; Braj with temple discovery, stays, maps, and conversational AI. | `React`, `Python`, `FastAPI`, `Leaflet` | `ACTIVE` | [Explore](https://github.com/ANMOLGOLA?tab=repositories) |
+| **Launchpad** | Technology community platform for managing teams, profiles, certifications, opportunities, and events. | `Next.js`, `React`, `Convex` | `IN ORBIT` | [Explore](https://github.com/ANMOLGOLA?tab=repositories) |
+| **Srijan** | AI-powered content creation platform exploring intelligent generation and creative workflows. | `AI`, `Generative AI`, `Web` | `IN ORBIT` | [Explore](https://github.com/ANMOLGOLA?tab=repositories) |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg" />
@@ -132,31 +132,30 @@
 
 ## 04 GitHub Universe
 
-<!-- Replace [EDIT ME] in the three widget URLs below with your exact GitHub username -->
 <div align="center">
   <table>
     <tr>
       <td align="center" width="54%">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=[EDIT ME]&show_icons=true&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&icon_color=7C3AED&border_color=1E293B&border_radius=12" />
-          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=[EDIT ME]&show_icons=true&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&icon_color=7C3AED&border_color=1E293B&border_radius=12" />
-          <img src="https://github-readme-stats.vercel.app/api?username=[EDIT ME]&show_icons=true&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&icon_color=7C3AED&border_color=1E293B&border_radius=12" width="100%" alt="GitHub Statistics" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ANMOLGOLA&show_icons=true&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&icon_color=7C3AED&border_color=1E293B&border_radius=12" />
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ANMOLGOLA&show_icons=true&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&icon_color=7C3AED&border_color=1E293B&border_radius=12" />
+          <img src="https://github-readme-stats.vercel.app/api?username=ANMOLGOLA&show_icons=true&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&icon_color=7C3AED&border_color=1E293B&border_radius=12" width="100%" alt="GitHub Statistics" />
         </picture>
       </td>
       <td align="center" width="46%">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=[EDIT ME]&layout=compact&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&border_color=1E293B&border_radius=12" />
-          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=[EDIT ME]&layout=compact&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&border_color=1E293B&border_radius=12" />
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[EDIT ME]&layout=compact&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&border_color=1E293B&border_radius=12" width="100%" alt="Top Languages" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ANMOLGOLA&layout=compact&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&border_color=1E293B&border_radius=12" />
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ANMOLGOLA&layout=compact&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&border_color=1E293B&border_radius=12" />
+          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ANMOLGOLA&layout=compact&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&border_color=1E293B&border_radius=12" width="100%" alt="Top Languages" />
         </picture>
       </td>
     </tr>
   </table>
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=[EDIT ME]&bg_color=080B1A&color=94A3B8&line=7C3AED&point=22D3EE&area=true&area_color=2563EB&hide_border=false&border_color=1E293B&radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=[EDIT ME]&bg_color=080B1A&color=94A3B8&line=7C3AED&point=22D3EE&area=true&area_color=2563EB&hide_border=false&border_color=1E293B&radius=12" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=[EDIT ME]&bg_color=080B1A&color=94A3B8&line=7C3AED&point=22D3EE&area=true&area_color=2563EB&hide_border=false&border_color=1E293B&radius=12" width="100%" alt="GitHub Contribution Graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ANMOLGOLA&bg_color=080B1A&color=94A3B8&line=7C3AED&point=22D3EE&area=true&area_color=2563EB&hide_border=false&border_color=1E293B&radius=12" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ANMOLGOLA&bg_color=080B1A&color=94A3B8&line=7C3AED&point=22D3EE&area=true&area_color=2563EB&hide_border=false&border_color=1E293B&radius=12" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ANMOLGOLA&bg_color=080B1A&color=94A3B8&line=7C3AED&point=22D3EE&area=true&area_color=2563EB&hide_border=false&border_color=1E293B&radius=12" width="100%" alt="GitHub Contribution Graph" />
   </picture>
 </div>
 
@@ -168,14 +167,15 @@
 
 ## 05 Achievements
 
-> **MISSION LOG** — Verified milestones across research, competitions, certifications, and community leadership.
+> **MISSION LOG** — Verified milestones across academics, cloud ecosystems, and community leadership.
 
 | Stardate | Category | Milestone |
 | :--- | :--- | :--- |
-| `2026` | **Hackathon** | `[EDIT ME] Winner / Finalist at <Hackathon Name> — built <project> in <hours>h.` |
-| `2025` | **Certification** | `[EDIT ME] <Cloud / AI Certification Name> — issued by <Provider>.` |
-| `2025` | **Community** | `[EDIT ME] Lead / Mentor / Speaker at <Tech Community or Campus Club>.` |
-| `2024` | **Milestone** | `[EDIT ME] Open-source contribution, publication, or key academic distinction.` |
+| `2026` | **Community** | **Google Student Ambassador** — Representing Google &amp; Gemini on campus and promoting AI literacy. |
+| `2025` | **Cloud** | **AWS Student Builder Campus Leader** — Driving AWS Builder Center initiatives and hands-on cloud learning. |
+| `2025` | **Leadership** | **Chief Operating Officer (COO) at Let's Cook** — Leading operations, coordination, and community execution. |
+| `2025` | **Campus** | **Event Co-Head at STAR Club (GLA University)** — Planning and coordinating student tech &amp; creative events. |
+| `Ongoing` | **Academics** | **B.Tech CS (AI &amp; ML)** at GLA University &amp; **BS in Data Science** at IIT Madras. |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg" />
@@ -191,20 +191,20 @@
 
 <br />
 
-<a href="https://linkedin.com/in/[EDIT ME]">
+<a href="https://linkedin.com/in/anmolgola66571">
   <img src="https://img.shields.io/badge/LinkedIn-0D1226?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" />
 </a>
 &nbsp;
-<a href="https://github.com/[EDIT ME]">
+<a href="https://github.com/ANMOLGOLA">
   <img src="https://img.shields.io/badge/GitHub-0D1226?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" />
 </a>
 &nbsp;
-<a href="mailto:[EDIT ME]">
-  <img src="https://img.shields.io/badge/Email-0D1226?style=for-the-badge&logo=gmail&logoColor=7C3AED" alt="Email" />
+<a href="https://anmol-gola-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-0D1226?style=for-the-badge&logo=vercel&logoColor=2563EB" alt="Portfolio" />
 </a>
 &nbsp;
-<a href="https://[EDIT ME]">
-  <img src="https://img.shields.io/badge/Portfolio-0D1226?style=for-the-badge&logo=vercel&logoColor=2563EB" alt="Portfolio" />
+<a href="https://www.instagram.com/anmolgola.in">
+  <img src="https://img.shields.io/badge/Instagram-0D1226?style=for-the-badge&logo=instagram&logoColor=7C3AED" alt="Instagram" />
 </a>
 
 <br /><br />
