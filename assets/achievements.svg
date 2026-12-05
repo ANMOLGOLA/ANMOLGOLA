@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 324" width="1000" height="324" role="img" aria-label="Mission Log and Leadership: Google Student Ambassador, AWS Student Builder Campus Leader, COO at Let's Cook, Event Co-Head at STAR Club">
+  <title>Achievements — Mission Log</title>
+  <defs>
+    <linearGradient id="logCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070C1E"/>
+      <stop offset="100%" stop-color="#0E1530"/>
+    </linearGradient>
+    <linearGradient id="eduBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Row 1 Left: Google Student Ambassador -->
+  <g transform="translate(0 0)">
+    <rect x="1" y="1" width="488" height="114" rx="14" fill="url(#logCard)" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="1" y="20" width="4" height="74" rx="2" fill="#22D3EE"/>
+    <text x="26" y="34" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6" fill="#22D3EE">2026  ·  COMMUNITY AMBASSADOR</text>
+    <text x="26" y="64" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#F8FAFC">Google Student Ambassador</text>
+    <text x="26" y="90" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#94A3B8">Representing Google &amp; Gemini on campus; driving AI literacy.</text>
+  </g>
+
+  <!-- Row 1 Right: AWS Student Builder -->
+  <g transform="translate(510 0)">
+    <rect x="1" y="1" width="488" height="114" rx="14" fill="url(#logCard)" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="1" y="20" width="4" height="74" rx="2" fill="#7C3AED"/>
+    <text x="26" y="34" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6" fill="#A78BFA">2025  ·  CLOUD LEADERSHIP</text>
+    <text x="26" y="64" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#F8FAFC">AWS Student Builder Campus Leader</text>
+    <text x="26" y="90" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#94A3B8">Leading AWS Builder Center adoption &amp; hands-on cloud sessions.</text>
+  </g>
+
+  <!-- Row 2 Left: COO Let's Cook -->
+  <g transform="translate(0 132)">
+    <rect x="1" y="1" width="488" height="114" rx="14" fill="url(#logCard)" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="1" y="20" width="4" height="74" rx="2" fill="#2563EB"/>
+    <text x="26" y="34" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6" fill="#60A5FA">2025  ·  OPERATIONS &amp; STRATEGY</text>
+    <text x="26" y="64" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#F8FAFC">Chief Operating Officer — Let's Cook</text>
+    <text x="26" y="90" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#94A3B8">Directing operations, cross-team execution &amp; community growth.</text>
+  </g>
+
+  <!-- Row 2 Right: STAR Club -->
+  <g transform="translate(510 132)">
+    <rect x="1" y="1" width="488" height="114" rx="14" fill="url(#logCard)" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="1" y="20" width="4" height="74" rx="2" fill="#38BDF8"/>
+    <text x="26" y="34" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6" fill="#38BDF8">2025  ·  CAMPUS LEADERSHIP</text>
+    <text x="26" y="64" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#F8FAFC">Event Co-Head — STAR Club (GLA)</text>
+    <text x="26" y="90" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#94A3B8">Coordinating campus tech events, workshops &amp; collaboration.</text>
+  </g>
+
+  <!-- Bottom Academic Dual-Track Strip -->
+  <g transform="translate(0 264)">
+    <rect x="1" y="1" width="998" height="58" rx="12" fill="url(#eduBar)" stroke="#334155" stroke-width="1"/>
+    <text x="28" y="35" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#22D3EE">ACADEMIC TRACK</text>
+    <text x="194" y="35" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="600" fill="#F8FAFC">B.Tech CS (AI &amp; ML) — GLA University</text>
+    <text x="536" y="35" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" fill="#64748B">|</text>
+    <text x="562" y="35" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="600" fill="#F8FAFC">BS in Data Science — IIT Madras</text>
+  </g>
+</svg>

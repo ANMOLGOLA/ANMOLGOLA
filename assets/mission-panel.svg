@@ -1,109 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 286" width="1000" height="286" role="img" aria-label="Mission Control Panel — About Anmol Gola: B.Tech Computer Science student specialising in Artificial Intelligence and Machine Learning.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 296" width="1000" height="296" role="img" aria-label="Mission Control Panel — About Anmol Gola">
   <title>Mission Control Panel — About Me</title>
   <defs>
-    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#080B1A"/>
-      <stop offset="100%" stop-color="#0D1226"/>
+    <linearGradient id="mpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A19"/>
+      <stop offset="100%" stop-color="#0E1530"/>
     </linearGradient>
 
-    <linearGradient id="panelStroke" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.5"/>
-      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.5"/>
+    <linearGradient id="mpBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.65"/>
     </linearGradient>
 
-    <radialGradient id="panelGlow" cx="15%" cy="15%" r="55%">
-      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#080B1A" stop-opacity="0"/>
+    <radialGradient id="mpGlow" cx="12%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#060A19" stop-opacity="0"/>
     </radialGradient>
 
-    <clipPath id="panelClip">
-      <rect x="1" y="1" width="998" height="284" rx="14"/>
+    <clipPath id="mpClip">
+      <rect x="1" y="1" width="998" height="294" rx="16"/>
     </clipPath>
 
     <style>
       .beacon {
-        animation: onlinePulse 3.8s ease-in-out infinite;
+        animation: onlinePulse 3.6s ease-in-out infinite;
       }
       @keyframes onlinePulse {
-        0%, 100% { opacity: 0.45; }
+        0%, 100% { opacity: 0.4; }
         50% { opacity: 1; }
       }
     </style>
   </defs>
 
-  <g clip-path="url(#panelClip)">
-    <!-- Background -->
-    <rect width="1000" height="286" fill="url(#panelBg)"/>
-    <rect width="1000" height="286" fill="url(#panelGlow)"/>
+  <g clip-path="url(#mpClip)">
+    <rect width="1000" height="296" fill="url(#mpBg)"/>
+    <rect width="1000" height="296" fill="url(#mpGlow)"/>
 
-    <!-- Top HUD Telemetry Header -->
-    <rect x="0" y="0" width="1000" height="46" fill="#0D1226" fill-opacity="0.92"/>
-    <line x1="0" y1="46" x2="1000" y2="46" stroke="#1E293B" stroke-width="1"/>
+    <!-- Top HUD Status Bar -->
+    <rect x="0" y="0" width="1000" height="50" fill="#0B1126"/>
+    <line x1="0" y1="50" x2="1000" y2="50" stroke="#1E293B" stroke-width="1"/>
 
-    <text x="32" y="28" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="2" fill="#94A3B8">MISSION CONTROL  //  01 PROFILE DOSSIER</text>
+    <text x="32" y="30" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="600" letter-spacing="2" fill="#94A3B8">MISSION CONTROL  //  01 ABOUT ME</text>
 
-    <!-- Status Pills -->
-    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.2">
-      <!-- STATUS: ONLINE -->
-      <rect x="530" y="12" width="144" height="22" rx="11" fill="#080B1A" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="0.9"/>
-      <circle class="beacon" cx="546" cy="23" r="3.2" fill="#22D3EE"/>
-      <text x="556" y="27" fill="#22D3EE">STATUS: ONLINE</text>
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1">
+      <rect x="498" y="12" width="156" height="26" rx="13" fill="#060A19" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1"/>
+      <circle class="beacon" cx="515" cy="25" r="3.6" fill="#22D3EE"/>
+      <text x="526" y="29" fill="#22D3EE">STATUS: ONLINE</text>
 
-      <!-- DOMAIN: AI/ML -->
-      <rect x="686" y="12" width="136" height="22" rx="11" fill="#080B1A" stroke="#7C3AED" stroke-opacity="0.45" stroke-width="0.9"/>
-      <text x="700" y="27" fill="#CBD5E1">DOMAIN: AI/ML</text>
+      <rect x="666" y="12" width="146" height="26" rx="13" fill="#060A19" stroke="#7C3AED" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="739" y="29" text-anchor="middle" fill="#E2E8F0">DOMAIN: AI/ML</text>
 
-      <!-- BASE: EARTH -->
-      <rect x="834" y="12" width="134" height="22" rx="11" fill="#080B1A" stroke="#2563EB" stroke-opacity="0.45" stroke-width="0.9"/>
-      <text x="854" y="27" fill="#CBD5E1">BASE: EARTH</text>
+      <rect x="824" y="12" width="144" height="26" rx="13" fill="#060A19" stroke="#2563EB" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="896" y="29" text-anchor="middle" fill="#E2E8F0">BASE: EARTH</text>
     </g>
 
-    <!-- Left Telemetry Metadata Column -->
-    <rect x="32" y="66" width="236" height="176" rx="10" fill="#0D1226" fill-opacity="0.72" stroke="#1E293B" stroke-width="1"/>
+    <!-- Left Telemetry Card -->
+    <rect x="32" y="70" width="252" height="196" rx="12" fill="#0D1530" stroke="#1E293B" stroke-width="1.1"/>
+    <rect x="32" y="70" width="252" height="4" rx="2" fill="#7C3AED"/>
+
     <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">
-      <text x="50" y="92" font-size="9.5" letter-spacing="1.8" fill="#64748B">OPERATOR</text>
-      <text x="50" y="110" font-size="13" font-weight="600" fill="#F8FAFC">ANMOL GOLA</text>
+      <text x="52" y="102" font-size="10.5" letter-spacing="1.6" fill="#64748B">OPERATOR</text>
+      <text x="52" y="124" font-size="15" font-weight="700" fill="#F8FAFC">ANMOL GOLA</text>
 
-      <line x1="50" y1="122" x2="250" y2="122" stroke="#1E293B" stroke-width="0.8"/>
+      <line x1="52" y1="138" x2="264" y2="138" stroke="#1E293B" stroke-width="1"/>
 
-      <text x="50" y="142" font-size="9.5" letter-spacing="1.8" fill="#64748B">SPECIALISATION</text>
-      <text x="50" y="160" font-size="11.5" fill="#CBD5E1">B.Tech CS (AI &amp; ML)</text>
+      <text x="52" y="160" font-size="10.5" letter-spacing="1.6" fill="#64748B">EDUCATION</text>
+      <text x="52" y="180" font-size="12.5" fill="#E2E8F0">B.Tech CS (AI &amp; ML) · GLA</text>
+      <text x="52" y="198" font-size="12.5" fill="#94A3B8">BS Data Science · IITM</text>
 
-      <line x1="50" y1="172" x2="250" y2="172" stroke="#1E293B" stroke-width="0.8"/>
+      <line x1="52" y1="212" x2="264" y2="212" stroke="#1E293B" stroke-width="1"/>
 
-      <text x="50" y="192" font-size="9.5" letter-spacing="1.8" fill="#64748B">CORE DIRECTIVE</text>
-      <text x="50" y="210" font-size="11.5" fill="#22D3EE">Learn · Experiment · Build</text>
+      <text x="52" y="234" font-size="10.5" letter-spacing="1.6" fill="#64748B">DIRECTIVE</text>
+      <text x="52" y="253" font-size="12.5" font-weight="600" fill="#22D3EE">Learn · Experiment · Ship</text>
     </g>
 
-    <!-- Right Narrative Bio Column -->
+    <!-- Right Narrative Bio -->
     <g>
-      <text x="298" y="84" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1.8" fill="#7C3AED">&gt; BIO_TRANSMISSION.LOG</text>
+      <text x="314" y="92" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.6" fill="#A78BFA">&gt; BIO_TRANSMISSION.LOG</text>
 
-      <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E2E8F0">
-        <text x="298" y="114">Hello! I'm Anmol Gola, a B.Tech Computer Science student specialising in</text>
-        <text x="298" y="138">Artificial Intelligence and Machine Learning. I enjoy building technology-driven</text>
-        <text x="298" y="162">solutions, experimenting with emerging AI technologies, exploring cloud</text>
-        <text x="298" y="186">platforms, and developing applications that solve real-world problems.</text>
-        <text x="298" y="212" fill="#CBD5E1">My journey combines engineering, experimentation, and curiosity:</text>
-        <text x="298" y="236" font-weight="600" fill="#22D3EE">always learning, always building.</text>
+      <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#E2E8F0">
+        <text x="314" y="126">Hello! I'm Anmol Gola, a B.Tech Computer Science student specialising in</text>
+        <text x="314" y="152">Artificial Intelligence and Machine Learning. I enjoy building technology-</text>
+        <text x="314" y="178">driven solutions, experimenting with emerging AI technologies, exploring</text>
+        <text x="314" y="204">cloud platforms, and developing applications that solve real-world problems.</text>
+        <text x="314" y="236" fill="#CBD5E1">My journey combines engineering, experimentation, and curiosity:</text>
+        <text x="314" y="262" font-weight="700" fill="#22D3EE">always learning, always building.</text>
       </g>
-    </g>
-
-    <!-- Bottom HUD Telemetry Bar -->
-    <line x1="32" y1="258" x2="968" y2="258" stroke="#1E293B" stroke-width="0.9"/>
-    <text x="32" y="274" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.6" fill="#64748B">CHANNEL: ENCRYPTED  ·  SIGNAL INTEGRITY: 99.98%</text>
-    <text x="968" y="274" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.6" fill="#64748B">COSMIC ENGINEER // HUD v1.0</text>
-
-    <!-- Precision Corner Brackets -->
-    <g stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.2" fill="none">
-      <path d="M 14 26 L 14 14 L 26 14"/>
-      <path d="M 974 14 L 986 14 L 986 26"/>
-      <path d="M 14 260 L 14 272 L 26 272"/>
-      <path d="M 974 272 L 986 272 L 986 260"/>
     </g>
   </g>
 
-  <!-- Outer Frame -->
-  <rect x="1" y="1" width="998" height="284" rx="14" fill="none" stroke="url(#panelStroke)" stroke-width="1.1"/>
+  <rect x="1" y="1" width="998" height="294" rx="16" fill="none" stroke="url(#mpBorder)" stroke-width="1.3"/>
 </svg>
