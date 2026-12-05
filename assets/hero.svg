@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-label="Anmol Gola — AI and Machine Learning Engineer, Cosmic Engineer Command Centre">
+  <title>Anmol Gola — Cosmic Engineer</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060916"/>
+      <stop offset="50%" stop-color="#080B1A"/>
+      <stop offset="100%" stop-color="#0D1226"/>
+    </linearGradient>
+
+    <radialGradient id="nebulaPurple" cx="22%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#7C3AED" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#080B1A" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="nebulaBlue" cx="78%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#080B1A" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="nebulaCyan" cx="84%" cy="22%" r="28%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#080B1A" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="75%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+
+    <radialGradient id="planetBody" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="32%" stop-color="#2563EB"/>
+      <stop offset="72%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#080B1A"/>
+    </radialGradient>
+
+    <radialGradient id="planetHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="55%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="orbitStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <clipPath id="heroClip">
+      <rect x="1" y="1" width="998" height="418" rx="16"/>
+    </clipPath>
+
+    <style>
+      .twinkle {
+        animation: starPulse 6s ease-in-out infinite;
+      }
+      @keyframes starPulse {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 0.95; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <!-- Deep space base and subtle layered nebulae -->
+    <rect width="1000" height="420" fill="url(#bgGrad)"/>
+    <rect width="1000" height="420" fill="url(#nebulaPurple)"/>
+    <rect width="1000" height="420" fill="url(#nebulaBlue)"/>
+    <rect width="1000" height="420" fill="url(#nebulaCyan)"/>
+
+    <!-- Subtle neural-network constellation motif (upper-right background) -->
+    <g stroke="#94A3B8" stroke-width="0.65" opacity="0.14" fill="none">
+      <line x1="560" y1="68" x2="628" y2="104"/>
+      <line x1="628" y1="104" x2="692" y2="62"/>
+      <line x1="628" y1="104" x2="660" y2="152"/>
+      <line x1="692" y1="62" x2="770" y2="86"/>
+      <line x1="770" y1="86" x2="848" y2="54"/>
+      <line x1="548" y1="320" x2="612" y2="352"/>
+      <line x1="612" y1="352" x2="686" y2="334"/>
+      <line x1="686" y1="334" x2="742" y2="368"/>
+    </g>
+
+    <!-- Static sparse star field -->
+    <g fill="#F8FAFC">
+      <circle cx="88" cy="42" r="1.0" opacity="0.55"/>
+      <circle cx="194" cy="64" r="0.8" opacity="0.4"/>
+      <circle cx="312" cy="36" r="1.2" opacity="0.6"/>
+      <circle cx="428" cy="54" r="0.9" opacity="0.45"/>
+      <circle cx="514" cy="34" r="1.1" opacity="0.5"/>
+      <circle cx="560" cy="68" r="1.5" opacity="0.7" fill="#22D3EE"/>
+      <circle cx="628" cy="104" r="1.3" opacity="0.65"/>
+      <circle cx="692" cy="62" r="1.2" opacity="0.55"/>
+      <circle cx="770" cy="86" r="1.4" opacity="0.7" fill="#7C3AED"/>
+      <circle cx="848" cy="54" r="1.1" opacity="0.55"/>
+      <circle cx="932" cy="48" r="1.3" opacity="0.65"/>
+      <circle cx="956" cy="138" r="0.9" opacity="0.45"/>
+      <circle cx="944" cy="296" r="1.2" opacity="0.55"/>
+      <circle cx="892" cy="364" r="1.0" opacity="0.45"/>
+      <circle cx="742" cy="368" r="1.4" opacity="0.6" fill="#22D3EE"/>
+      <circle cx="686" cy="334" r="1.1" opacity="0.45"/>
+      <circle cx="612" cy="352" r="1.2" opacity="0.5"/>
+      <circle cx="548" cy="320" r="1.0" opacity="0.4"/>
+      <circle cx="468" cy="378" r="0.9" opacity="0.4"/>
+      <circle cx="242" cy="356" r="1.1" opacity="0.45"/>
+      <circle cx="118" cy="332" r="0.8" opacity="0.35"/>
+      <circle cx="36" cy="182" r="1.0" opacity="0.45"/>
+    </g>
+
+    <!-- Single subtle twinkling star group (one animation for background starfield) -->
+    <g class="twinkle" fill="#F8FAFC">
+      <circle cx="146" cy="96" r="1.4"/>
+      <circle cx="382" cy="84" r="1.2" fill="#22D3EE"/>
+      <circle cx="660" cy="152" r="1.5" fill="#7C3AED"/>
+      <circle cx="912" cy="98" r="1.6"/>
+      <circle cx="586" cy="276" r="1.3" fill="#22D3EE"/>
+      <circle cx="842" cy="342" r="1.5"/>
+      <circle cx="324" cy="338" r="1.2"/>
+    </g>
+
+    <!-- Faint glowing cosmic particles -->
+    <g opacity="0.35">
+      <circle cx="640" cy="238" r="2.2" fill="#7C3AED"/>
+      <circle cx="710" cy="132" r="1.8" fill="#22D3EE"/>
+      <circle cx="888" cy="252" r="2.0" fill="#2563EB"/>
+      <circle cx="510" cy="148" r="1.6" fill="#7C3AED"/>
+    </g>
+
+    <!-- Orbital System (Right Visual Region: one slow planet motion) -->
+    <g transform="translate(778 206)">
+      <!-- Atmospheric glow -->
+      <circle cx="0" cy="0" r="64" fill="url(#planetHalo)"/>
+
+      <!-- Back orbital arcs -->
+      <g transform="rotate(-17)">
+        <ellipse cx="0" cy="0" rx="176" ry="58" fill="none" stroke="#7C3AED" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 6"/>
+        <ellipse cx="0" cy="0" rx="134" ry="44" fill="none" stroke="url(#orbitStroke)" stroke-width="1.2"/>
+        <ellipse cx="0" cy="0" rx="88" ry="27" fill="none" stroke="#2563EB" stroke-opacity="0.32" stroke-width="0.9"/>
+      </g>
+
+      <!-- Central Planet -->
+      <circle cx="0" cy="0" r="37" fill="url(#planetBody)"/>
+      <circle cx="0" cy="0" r="37" fill="none" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="0.9"/>
+
+      <!-- Minimal Space Station Silhouette (upper-right orbital anchor) -->
+      <g transform="translate(112 -86) rotate(-18)" opacity="0.72">
+        <rect x="-13" y="-2.5" width="7" height="5" rx="0.8" fill="#2563EB" stroke="#22D3EE" stroke-width="0.5"/>
+        <rect x="6" y="-2.5" width="7" height="5" rx="0.8" fill="#2563EB" stroke="#22D3EE" stroke-width="0.5"/>
+        <line x1="-6" y1="0" x2="6" y2="0" stroke="#94A3B8" stroke-width="1.2"/>
+        <rect x="-2.2" y="-3.5" width="4.4" height="7" rx="1.2" fill="#F8FAFC"/>
+      </g>
+
+      <!-- Slowly Orbiting Satellite Planet -->
+      <g transform="rotate(-17)">
+        <g>
+          <circle cx="0" cy="0" r="8.5" fill="#22D3EE" opacity="0.18"/>
+          <circle cx="0" cy="0" r="4.6" fill="#F8FAFC"/>
+          <circle cx="0" cy="0" r="4.6" fill="#22D3EE" opacity="0.55"/>
+          <animateMotion dur="28s" repeatCount="indefinite" path="M -134,0 A 134,44 0 1,0 134,0 A 134,44 0 1,0 -134,0"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Minimal HUD Corner Accents -->
+    <g stroke="#22D3EE" stroke-width="1.2" stroke-opacity="0.45" fill="none">
+      <path d="M 20 34 L 20 20 L 34 20"/>
+      <path d="M 966 20 L 980 20 L 980 34"/>
+      <path d="M 20 386 L 20 400 L 34 400"/>
+      <path d="M 966 400 L 980 400 L 980 386"/>
+    </g>
+
+    <!-- Primary Typography Block (Generous Negative Space) -->
+    <g>
+      <!-- Top Telemetry Label -->
+      <circle cx="68" cy="70" r="3" fill="#22D3EE"/>
+      <text x="80" y="74" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.4" fill="#94A3B8">CMD // COSMIC ENGINEER  ·  SECTOR 01</text>
+
+      <!-- Heading -->
+      <text x="64" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="6" fill="url(#titleGrad)">ANMOL GOLA</text>
+
+      <!-- Accent Rule -->
+      <rect x="64" y="170" width="248" height="2" rx="1" fill="url(#accentRule)"/>
+
+      <!-- Subtitle -->
+      <text x="64" y="206" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="3.6" fill="#22D3EE">AI &amp; MACHINE LEARNING ENGINEER</text>
+
+      <!-- Role Line -->
+      <text x="64" y="236" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="1.7" fill="#94A3B8">DEVELOPER  |  TECHNOLOGY ENTHUSIAST  |  COMMUNITY BUILDER</text>
+
+      <!-- Tagline -->
+      <text x="64" y="286" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-style="italic" fill="#CBD5E1">"Building intelligent systems. Exploring infinite possibilities."</text>
+
+      <!-- Bottom Telemetry Readout -->
+      <line x1="64" y1="354" x2="520" y2="354" stroke="#1E293B" stroke-width="1"/>
+      <text x="64" y="376" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.8" fill="#64748B">TRAJECTORY: AI · CLOUD · FULL STACK    //    TELEMETRY: NOMINAL</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="998" height="418" rx="16" fill="none" stroke="url(#frameGrad)" stroke-width="1.2"/>
+</svg>

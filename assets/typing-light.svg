@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 52" width="1000" height="52" role="img" aria-label="Focus areas: AI and Machine Learning, Full Stack Development, Cloud Computing, Building AI-powered applications, Exploring Emerging Technologies">
+  <title>Anmol Gola — Active Focus Telemetry</title>
+  <defs>
+    <linearGradient id="pillStrokeLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#0891B2" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <clipPath id="clip1L">
+      <rect x="292" y="10" height="32" width="0">
+        <animate attributeName="width" dur="20s" repeatCount="indefinite"
+          keyTimes="0;0.07;0.15;0.19;1"
+          values="0;208;208;0;0"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip2L">
+      <rect x="292" y="10" height="32" width="0">
+        <animate attributeName="width" dur="20s" repeatCount="indefinite"
+          keyTimes="0;0.20;0.27;0.35;0.39;1"
+          values="0;0;218;218;0;0"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip3L">
+      <rect x="292" y="10" height="32" width="0">
+        <animate attributeName="width" dur="20s" repeatCount="indefinite"
+          keyTimes="0;0.40;0.46;0.55;0.59;1"
+          values="0;0;150;150;0;0"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip4L">
+      <rect x="292" y="10" height="32" width="0">
+        <animate attributeName="width" dur="20s" repeatCount="indefinite"
+          keyTimes="0;0.60;0.68;0.75;0.79;1"
+          values="0;0;314;314;0;0"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip5L">
+      <rect x="292" y="10" height="32" width="0">
+        <animate attributeName="width" dur="20s" repeatCount="indefinite"
+          keyTimes="0;0.80;0.88;0.95;0.99;1"
+          values="0;0;304;304;0;0"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <!-- Telemetry Pill Container (Light Theme) -->
+  <rect x="220" y="6" width="560" height="40" rx="20" fill="#F1F5F9" stroke="url(#pillStrokeLight)" stroke-width="1.1"/>
+
+  <!-- Terminal Prompt -->
+  <text x="266" y="31" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="700" fill="#2563EB">&gt;</text>
+
+  <!-- Animated Typing Phrases -->
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15.5" fill="#0F172A">
+    <text x="292" y="31" clip-path="url(#clip1L)">AI &amp; Machine Learning</text>
+    <text x="292" y="31" clip-path="url(#clip2L)">Full Stack Development</text>
+    <text x="292" y="31" clip-path="url(#clip3L)">Cloud Computing</text>
+    <text x="292" y="31" clip-path="url(#clip4L)">Building AI-powered applications</text>
+    <text x="292" y="31" clip-path="url(#clip5L)">Exploring Emerging Technologies</text>
+  </g>
+
+  <!-- Synchronized Cursor -->
+  <rect x="292" y="17" width="2" height="18" rx="1" fill="#2563EB">
+    <animate attributeName="x" dur="20s" repeatCount="indefinite"
+      keyTimes="0;0.07;0.15;0.19;0.20;0.27;0.35;0.39;0.40;0.46;0.55;0.59;0.60;0.68;0.75;0.79;0.80;0.88;0.95;0.99;1"
+      values="292;500;500;292;292;510;510;292;292;442;442;292;292;606;606;292;292;596;596;292;292"/>
+  </rect>
+</svg>

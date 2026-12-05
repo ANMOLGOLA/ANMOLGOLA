@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 32" width="1000" height="32" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="orbitLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#7C3AED" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.75"/>
+      <stop offset="78%" stop-color="#2563EB" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Thin orbital horizon line -->
+  <line x1="40" y1="16" x2="960" y2="16" stroke="url(#orbitLine)" stroke-width="1"/>
+
+  <!-- Subtle flanking nodes -->
+  <circle cx="380" cy="16" r="1.5" fill="#7C3AED" opacity="0.65"/>
+  <circle cx="620" cy="16" r="1.5" fill="#2563EB" opacity="0.65"/>
+
+  <!-- Center mini orbit ring and 4-point star -->
+  <circle cx="500" cy="16" r="12" fill="url(#starGlow)"/>
+  <ellipse cx="500" cy="16" rx="22" ry="6.5" transform="rotate(-14 500 16)" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="0.9"/>
+  <path d="M500 8 L501.8 14.2 L508 16 L501.8 17.8 L500 24 L498.2 17.8 L492 16 L498.2 14.2 Z" fill="#F8FAFC"/>
+</svg>

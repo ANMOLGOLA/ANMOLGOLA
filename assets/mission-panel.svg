@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 286" width="1000" height="286" role="img" aria-label="Mission Control Panel — About Anmol Gola: B.Tech Computer Science student specialising in Artificial Intelligence and Machine Learning.">
+  <title>Mission Control Panel — About Me</title>
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080B1A"/>
+      <stop offset="100%" stop-color="#0D1226"/>
+    </linearGradient>
+
+    <linearGradient id="panelStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <radialGradient id="panelGlow" cx="15%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#080B1A" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="panelClip">
+      <rect x="1" y="1" width="998" height="284" rx="14"/>
+    </clipPath>
+
+    <style>
+      .beacon {
+        animation: onlinePulse 3.8s ease-in-out infinite;
+      }
+      @keyframes onlinePulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#panelClip)">
+    <!-- Background -->
+    <rect width="1000" height="286" fill="url(#panelBg)"/>
+    <rect width="1000" height="286" fill="url(#panelGlow)"/>
+
+    <!-- Top HUD Telemetry Header -->
+    <rect x="0" y="0" width="1000" height="46" fill="#0D1226" fill-opacity="0.92"/>
+    <line x1="0" y1="46" x2="1000" y2="46" stroke="#1E293B" stroke-width="1"/>
+
+    <text x="32" y="28" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="2" fill="#94A3B8">MISSION CONTROL  //  01 PROFILE DOSSIER</text>
+
+    <!-- Status Pills -->
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.2">
+      <!-- STATUS: ONLINE -->
+      <rect x="530" y="12" width="144" height="22" rx="11" fill="#080B1A" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="0.9"/>
+      <circle class="beacon" cx="546" cy="23" r="3.2" fill="#22D3EE"/>
+      <text x="556" y="27" fill="#22D3EE">STATUS: ONLINE</text>
+
+      <!-- DOMAIN: AI/ML -->
+      <rect x="686" y="12" width="136" height="22" rx="11" fill="#080B1A" stroke="#7C3AED" stroke-opacity="0.45" stroke-width="0.9"/>
+      <text x="700" y="27" fill="#CBD5E1">DOMAIN: AI/ML</text>
+
+      <!-- BASE: EARTH -->
+      <rect x="834" y="12" width="134" height="22" rx="11" fill="#080B1A" stroke="#2563EB" stroke-opacity="0.45" stroke-width="0.9"/>
+      <text x="854" y="27" fill="#CBD5E1">BASE: EARTH</text>
+    </g>
+
+    <!-- Left Telemetry Metadata Column -->
+    <rect x="32" y="66" width="236" height="176" rx="10" fill="#0D1226" fill-opacity="0.72" stroke="#1E293B" stroke-width="1"/>
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">
+      <text x="50" y="92" font-size="9.5" letter-spacing="1.8" fill="#64748B">OPERATOR</text>
+      <text x="50" y="110" font-size="13" font-weight="600" fill="#F8FAFC">ANMOL GOLA</text>
+
+      <line x1="50" y1="122" x2="250" y2="122" stroke="#1E293B" stroke-width="0.8"/>
+
+      <text x="50" y="142" font-size="9.5" letter-spacing="1.8" fill="#64748B">SPECIALISATION</text>
+      <text x="50" y="160" font-size="11.5" fill="#CBD5E1">B.Tech CS (AI &amp; ML)</text>
+
+      <line x1="50" y1="172" x2="250" y2="172" stroke="#1E293B" stroke-width="0.8"/>
+
+      <text x="50" y="192" font-size="9.5" letter-spacing="1.8" fill="#64748B">CORE DIRECTIVE</text>
+      <text x="50" y="210" font-size="11.5" fill="#22D3EE">Learn · Experiment · Build</text>
+    </g>
+
+    <!-- Right Narrative Bio Column -->
+    <g>
+      <text x="298" y="84" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1.8" fill="#7C3AED">&gt; BIO_TRANSMISSION.LOG</text>
+
+      <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E2E8F0">
+        <text x="298" y="114">Hello! I'm Anmol Gola, a B.Tech Computer Science student specialising in</text>
+        <text x="298" y="138">Artificial Intelligence and Machine Learning. I enjoy building technology-driven</text>
+        <text x="298" y="162">solutions, experimenting with emerging AI technologies, exploring cloud</text>
+        <text x="298" y="186">platforms, and developing applications that solve real-world problems.</text>
+        <text x="298" y="212" fill="#CBD5E1">My journey combines engineering, experimentation, and curiosity:</text>
+        <text x="298" y="236" font-weight="600" fill="#22D3EE">always learning, always building.</text>
+      </g>
+    </g>
+
+    <!-- Bottom HUD Telemetry Bar -->
+    <line x1="32" y1="258" x2="968" y2="258" stroke="#1E293B" stroke-width="0.9"/>
+    <text x="32" y="274" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.6" fill="#64748B">CHANNEL: ENCRYPTED  ·  SIGNAL INTEGRITY: 99.98%</text>
+    <text x="968" y="274" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.6" fill="#64748B">COSMIC ENGINEER // HUD v1.0</text>
+
+    <!-- Precision Corner Brackets -->
+    <g stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.2" fill="none">
+      <path d="M 14 26 L 14 14 L 26 14"/>
+      <path d="M 974 14 L 986 14 L 986 26"/>
+      <path d="M 14 260 L 14 272 L 26 272"/>
+      <path d="M 974 272 L 986 272 L 986 260"/>
+    </g>
+  </g>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="998" height="284" rx="14" fill="none" stroke="url(#panelStroke)" stroke-width="1.1"/>
+</svg>

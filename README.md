@@ -1,414 +1,219 @@
 <div align="center">
 
-<!-- HERO SECTION -->
+<!-- HERO BANNER -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero.svg" />
+  <img src="./assets/hero.svg" width="100%" alt="Anmol Gola — AI & Machine Learning Engineer | Building intelligent systems. Exploring infinite possibilities." />
+</picture>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:1e1b4b,55:4c1d95,80:2563eb,100:06b6d4&height=260&section=header&text=ANMOL%20GOLA&fontSize=85&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=ENGINEERING%20INTELLIGENCE.%20BUILDING%20THE%20FUTURE.&descAlignY=60&descSize=15" />
+<br />
 
-<br/>
+<!-- TYPING TELEMETRY LINE -->
+<!-- Fallback option (replace <picture> with readme-typing-svg if desired):
+     https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1400&color=22D3EE&center=true&vCenter=true&width=600&lines=AI+%26+Machine+Learning;Full+Stack+Development;Cloud+Computing;Building+AI-powered+applications;Exploring+Emerging+Technologies -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/typing.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg" />
+  <img src="./assets/typing.svg" width="100%" alt="AI & Machine Learning | Full Stack Development | Cloud Computing | Building AI-powered applications | Exploring Emerging Technologies" />
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&width=800&lines=AI%2FML+Developer+%F0%9F%A4%96;Data+Science+Explorer+%F0%9F%93%8A;Cloud+%26+DevOps+Enthusiast+%E2%98%81%EF%B8%8F;Technology+Community+Builder+%F0%9F%9A%80;Turning+Ideas+Into+Intelligent+Solutions." />
+<br />
 
-<br/><br/>
-
-<a href="https://github.com/ANMOLGOLA">
-<img src="https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://linkedin.com/in/anmolgola66571">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-<a href="https://www.instagram.com/anmolgola.in">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram"/>
-</a>
-<a href="https://anmol-gola-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=ANMOLGOLA&style=for-the-badge&color=7C3AED&label=PROFILE+VISITORS" />
-<img src="https://img.shields.io/github/followers/ANMOLGOLA?style=for-the-badge&color=2563EB&label=FOLLOWERS" />
-
-<br/><br/>
-
-**`THINK • BUILD • INNOVATE • REPEAT`**
+<!-- COMMAND NAVIGATION ROW -->
+<p>
+  <a href="#01-about-me"><code>01 About Me</code></a> &nbsp;|&nbsp;
+  <a href="#02-technology-stack"><code>02 Technology Stack</code></a> &nbsp;|&nbsp;
+  <a href="#03-featured-missions"><code>03 Featured Missions</code></a> &nbsp;|&nbsp;
+  <a href="#04-github-universe"><code>04 GitHub Universe</code></a> &nbsp;|&nbsp;
+  <a href="#05-achievements"><code>05 Achievements</code></a> &nbsp;|&nbsp;
+  <a href="#06-connect"><code>06 Connect</code></a>
+</p>
 
 </div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</picture>
 
-<!-- ABOUT ME -->
+## 01 About Me
 
-<h2 align="center">◈ THE DEVELOPER BEHIND THE CODE</h2>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/mission-panel.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/mission-panel.svg" />
+    <img src="./assets/mission-panel.svg" width="100%" alt="Hello! I'm Anmol Gola, a B.Tech Computer Science student specialising in Artificial Intelligence and Machine Learning. I enjoy building technology-driven solutions, experimenting with emerging AI technologies, exploring cloud platforms, and developing applications that solve real-world problems. My journey combines engineering, experimentation, and curiosity: always learning, always building." />
+  </picture>
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</picture>
+
+## 02 Technology Stack
 
 <table>
-<tr>
-<td width="58%" valign="top">
-
-### Hey, I'm Anmol! 👋
-
-I'm an aspiring **AI/ML Developer and Data Science enthusiast** passionate about transforming innovative ideas into meaningful technology.
-
-Currently exploring the intersection of Artificial Intelligence, Machine Learning, Cloud Computing, and Software Engineering.
-
-🎓 B.Tech in Computer Science & Engineering (AI & ML) at GLA University.
-
-📊 Pursuing BS in Data Science from IIT Madras.
-
-🤖 Exploring Generative AI, Machine Learning and intelligent agents.
-
-☁️ Building knowledge in AWS, Google Cloud and Microsoft Azure.
-
-💻 Strengthening my programming and Data Structures & Algorithms fundamentals.
-
-🌍 Passionate about open-source, technology communities and developer ecosystems.
-
-🚀 Always experimenting, learning and building something new.
-
-</td>
-
-<td width="42%" valign="top">
-
-### `$ whoami`
-
-```yaml
-name: Anmol Gola
-
-identity:
-  - AI/ML Developer
-  - Data Science Enthusiast
-  - Community Builder
-
-education:
-  - GLA University
-  - IIT Madras
-
-interests:
-  - Artificial Intelligence
-  - Generative AI
-  - Cloud Computing
-  - Open Source
-  - Software Engineering
-
-mindset: >
-  Learn continuously.
-  Build fearlessly.
-  Create meaningful impact.
-```
-
-</td>
-</tr>
+  <thead>
+    <tr>
+      <th align="left" width="26%">Subsystem</th>
+      <th align="left">Active Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Navigation Systems</strong><br /><sub>Languages</sub></td>
+      <td>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,java,js,ts,html,css&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,cpp,java,js,ts,html,css&theme=light" />
+          <img src="https://skillicons.dev/icons?i=py,cpp,java,js,ts,html,css&theme=dark" height="40" alt="Python, C++, Java, JavaScript, TypeScript, HTML, CSS" />
+        </picture>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Propulsion</strong><br /><sub>ML &amp; AI Frameworks</sub></td>
+      <td>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,fastapi&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,fastapi&theme=light" />
+          <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,fastapi&theme=dark" height="40" alt="PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI" />
+        </picture>
+        <br />
+        <sub><code>NumPy</code> · <code>Pandas</code> · <code>Hugging Face</code> · <code>LangChain</code> · <code>[EDIT ME]</code></sub>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Orbital Infrastructure</strong><br /><sub>Cloud &amp; DevOps</sub></td>
+      <td>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,githubactions,linux&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,githubactions,linux&theme=light" />
+          <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,githubactions,linux&theme=dark" height="40" alt="AWS, GCP, Azure, Docker, Kubernetes, GitHub Actions, Linux" />
+        </picture>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Ground Control</strong><br /><sub>Tools &amp; Databases</sub></td>
+      <td>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,postgres,mongodb,firebase,postman&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,vscode,postgres,mongodb,firebase,postman&theme=light" />
+          <img src="https://skillicons.dev/icons?i=git,github,vscode,postgres,mongodb,firebase,postman&theme=dark" height="40" alt="Git, GitHub, VS Code, PostgreSQL, MongoDB, Firebase, Postman" />
+        </picture>
+      </td>
+    </tr>
+  </tbody>
 </table>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</picture>
 
-<!-- LEADERSHIP -->
+## 03 Featured Missions
 
-<h2 align="center">◈ LEADERSHIP & COMMUNITY</h2>
+| Mission | Objective | Tech Used | Status | Link |
+| :--- | :--- | :--- | :--- | :--- |
+| **`[EDIT ME] Mission 01`** | `[EDIT ME] One-line summary of the AI/ML problem solved and measurable outcome.` | `Python`, `PyTorch`, `FastAPI` | `ACTIVE` | [[EDIT ME] Repo](https://github.com/EDIT_ME/EDIT_ME) |
+| **`[EDIT ME] Mission 02`** | `[EDIT ME] One-line summary of your full-stack or AI-powered web application.` | `TypeScript`, `Next.js`, `OpenAI` | `DEPLOYED` | [[EDIT ME] Repo](https://github.com/EDIT_ME/EDIT_ME) |
+| **`[EDIT ME] Mission 03`** | `[EDIT ME] One-line summary of your cloud, MLOps, or data pipeline project.` | `Docker`, `GCP`, `PostgreSQL` | `DEPLOYED` | [[EDIT ME] Repo](https://github.com/EDIT_ME/EDIT_ME) |
+| **`[EDIT ME] Mission 04`** | `[EDIT ME] One-line summary of an experimental research tool or hackathon build.` | `scikit-learn`, `OpenCV`, `Streamlit` | `IN ORBIT` | [[EDIT ME] Repo](https://github.com/EDIT_ME/EDIT_ME) |
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</picture>
+
+## 04 GitHub Universe
+
+<!-- Replace [EDIT ME] in the three widget URLs below with your exact GitHub username -->
 <div align="center">
+  <table>
+    <tr>
+      <td align="center" width="54%">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=[EDIT ME]&show_icons=true&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&icon_color=7C3AED&border_color=1E293B&border_radius=12" />
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=[EDIT ME]&show_icons=true&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&icon_color=7C3AED&border_color=1E293B&border_radius=12" />
+          <img src="https://github-readme-stats.vercel.app/api?username=[EDIT ME]&show_icons=true&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&icon_color=7C3AED&border_color=1E293B&border_radius=12" width="100%" alt="GitHub Statistics" />
+        </picture>
+      </td>
+      <td align="center" width="46%">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=[EDIT ME]&layout=compact&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&border_color=1E293B&border_radius=12" />
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=[EDIT ME]&layout=compact&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&border_color=1E293B&border_radius=12" />
+          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[EDIT ME]&layout=compact&hide_border=false&bg_color=080B1A&title_color=22D3EE&text_color=F8FAFC&border_color=1E293B&border_radius=12" width="100%" alt="Top Languages" />
+        </picture>
+      </td>
+    </tr>
+  </table>
 
-*Technology is powerful. Communities make it impactful.*
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=[EDIT ME]&bg_color=080B1A&color=94A3B8&line=7C3AED&point=22D3EE&area=true&area_color=2563EB&hide_border=false&border_color=1E293B&radius=12" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=[EDIT ME]&bg_color=080B1A&color=94A3B8&line=7C3AED&point=22D3EE&area=true&area_color=2563EB&hide_border=false&border_color=1E293B&radius=12" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=[EDIT ME]&bg_color=080B1A&color=94A3B8&line=7C3AED&point=22D3EE&area=true&area_color=2563EB&hide_border=false&border_color=1E293B&radius=12" width="100%" alt="GitHub Contribution Graph" />
+  </picture>
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</picture>
+
+## 05 Achievements
+
+> **MISSION LOG** — Verified milestones across research, competitions, certifications, and community leadership.
+
+| Stardate | Category | Milestone |
+| :--- | :--- | :--- |
+| `2026` | **Hackathon** | `[EDIT ME] Winner / Finalist at <Hackathon Name> — built <project> in <hours>h.` |
+| `2025` | **Certification** | `[EDIT ME] <Cloud / AI Certification Name> — issued by <Provider>.` |
+| `2025` | **Community** | `[EDIT ME] Lead / Mentor / Speaker at <Tech Community or Campus Club>.` |
+| `2024` | **Milestone** | `[EDIT ME] Open-source contribution, publication, or key academic distinction.` |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</picture>
+
+## 06 Connect
 
 <div align="center">
 
-### 🌐 GOOGLE
-
-<img src="https://img.shields.io/badge/GOOGLE-STUDENT_AMBASSADOR-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-
-</div>
-
-- Google Student Ambassador 2026.
-- Represented Google and Gemini on campus.
-- Promoted AI literacy and emerging technologies.
-- Organized student engagement initiatives.
-- Encouraged students to explore Google's AI ecosystem.
-
-</td>
-
-<td width="50%" valign="top">
-
-<div align="center">
-
-### ☁️ AMAZON WEB SERVICES
-
-<img src="https://img.shields.io/badge/AWS-STUDENT_BUILDER_CAMPUS_LEADER-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-
-</div>
-
-- AWS Student Builder Campus Leader.
-- Promoted AWS Builder Center.
-- Organized cloud awareness initiatives.
-- Encouraged hands-on cloud learning.
-- Connected students with the AWS ecosystem.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 🚀 LET'S COOK
-
-<img src="https://img.shields.io/badge/LEADERSHIP-CHIEF_OPERATING_OFFICER-7C3AED?style=for-the-badge"/>
-
-</div>
-
-- Chief Operating Officer (COO).
-- Supporting organizational operations.
-- Driving team coordination and execution.
-- Contributing to community initiatives.
-
-</td>
-
-<td width="50%" valign="top">
-
-<div align="center">
-
-### ⭐ STAR CLUB
-
-<img src="https://img.shields.io/badge/GLA_UNIVERSITY-EVENT_CO--HEAD-06B6D4?style=for-the-badge"/>
-
-</div>
-
-- Event Co-Head at STAR Club.
-- Supporting event planning and execution.
-- Coordinating student engagement activities.
-- Promoting collaboration and creativity.
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-**BUILD COMMUNITIES. EMPOWER PEOPLE. CREATE IMPACT.**
-
-</div>
-
----
-
-<!-- PROJECTS -->
-
-<h2 align="center">◈ THINGS I'M BUILDING</h2>
-
-<div align="center">
-
-*Ideas are everywhere. Execution makes the difference.*
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ TraceMail
-
-**AI-Powered Email Fraud Detection**
-
-An intelligent email classification platform designed to distinguish legitimate emails, phishing attempts and spam using Machine Learning and NLP.
-
-`Python` `PyTorch` `Transformers` `DistilBERT`
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🛕 BhaktiPath
-
-**Spiritual Travel & Temple Discovery**
-
-A digital platform designed to improve spiritual tourism across Mathura and the Braj region through temple discovery, accommodation information, maps and conversational assistance.
-
-`React` `Python` `FastAPI` `Leaflet`
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🚀 Launchpad
-
-**Technology Community Platform**
-
-A community-oriented platform concept for managing teams, profiles, certifications, opportunities and event registrations.
-
-`Next.js` `React` `Convex`
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🧠 Srijan
-
-**AI-Powered Content Creation**
-
-Exploring intelligent content generation and AI-assisted creative workflows.
-
-`AI` `Generative AI` `Web Technologies`
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- TECH STACK -->
-
-<h2 align="center">◈ MY TECH ARSENAL</h2>
-
-<div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,c,js&theme=dark" />
-
-<br/><br/>
-
-### Artificial Intelligence & Machine Learning
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-
-<br/><br/>
-
-### Web Development
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs&theme=dark" />
-
-<br/><br/>
-
-### Cloud & DevOps
-
-<img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,vercel&theme=dark" />
-
-<br/><br/>
-
-### Databases & Developer Tools
-
-<img src="https://skillicons.dev/icons?i=postgres,git,github,vscode,linux&theme=dark" />
-
-</div>
-
----
-
-<!-- GITHUB ANALYTICS -->
-
-<h2 align="center">◈ GITHUB ANALYTICS</h2>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ANMOLGOLA&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=7C3AED&text_color=FFFFFF&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ANMOLGOLA&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=FFFFFF&langs_count=8" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=ANMOLGOLA&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=7C3AED&currStreakLabel=22D3EE" />
-
-</div>
-
----
-
-<!-- CONTRIBUTION GRAPH -->
-
-<h2 align="center">◈ CONTRIBUTION ACTIVITY</h2>
-
-<div align="center">
-<a href="https://github.com/ANMOLGOLA/ANMOLGOLA">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=ANMOLGOLA&bg_color=0D1117&color=22D3EE&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=ANMOL%20GOLA%20CONTRIBUTION%20ACTIVITY&cache_seconds=3600"
-    alt="GitHub contribution activity"
-  />
+**Open a communication channel** — always open to AI/ML collaborations, research, and engineering conversations.
+
+<br />
+
+<a href="https://linkedin.com/in/[EDIT ME]">
+  <img src="https://img.shields.io/badge/LinkedIn-0D1226?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="https://github.com/[EDIT ME]">
+  <img src="https://img.shields.io/badge/GitHub-0D1226?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" />
+</a>
+&nbsp;
+<a href="mailto:[EDIT ME]">
+  <img src="https://img.shields.io/badge/Email-0D1226?style=for-the-badge&logo=gmail&logoColor=7C3AED" alt="Email" />
+</a>
+&nbsp;
+<a href="https://[EDIT ME]">
+  <img src="https://img.shields.io/badge/Portfolio-0D1226?style=for-the-badge&logo=vercel&logoColor=2563EB" alt="Portfolio" />
 </a>
 
-</div>
+<br /><br />
 
----
-
-<!-- TROPHIES -->
-
-<h2 align="center">◈ GITHUB TROPHIES</h2>
-
-<div align="center">
-
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=ANMOLGOLA&theme=algolia&no-frame=true&no-bg=true&margin-w=10&column=7" />
-
-</div>
-
----
-
-<!-- CURRENTLY -->
-
-<h2 align="center">◈ CURRENTLY EXPLORING</h2>
-
-<div align="center">
-
-| Domain | Focus |
-|:---:|:---|
-| 🤖 AI / ML | Deep Learning, NLP, Generative AI |
-| 📊 Data Science | Data Analysis, Visualization, Statistics |
-| ☁️ Cloud | AWS, Google Cloud, Microsoft Azure |
-| 💻 Programming | Java, Python, DSA |
-| 🛠️ Engineering | Full-Stack Development, DevOps |
-| 🌍 Community | Open Source & Developer Ecosystems |
-
-</div>
-
----
-
-<!-- CONNECT -->
-
-<h2 align="center">◈ LET'S CONNECT & BUILD</h2>
-
-<div align="center">
-
-**Have an interesting idea, collaboration opportunity, or technology project?**
-
-Let's connect and create something meaningful.
-
-<br/>
-
-<a href="https://linkedin.com/in/anmolgola66571">
-<img src="https://img.shields.io/badge/LinkedIn-LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://www.instagram.com/anmolgola.in">
-<img src="https://img.shields.io/badge/Instagram-FOLLOW_ME-E4405F?style=for-the-badge&logo=instagram"/>
-</a>
-
-<a href="https://anmol-gola-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-VISIT_WEBSITE-7C3AED?style=for-the-badge&logo=vercel"/>
-</a>
-
-<a href="https://github.com/ANMOLGOLA">
-<img src="https://img.shields.io/badge/GitHub-EXPLORE_REPOSITORIES-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-<br/><br/>
-
-### 💭 A LITTLE REMINDER
-
-*"The best way to predict the future is to build it."*
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,35:2563eb,70:4c1d95,100:050816&height=130&section=footer&animation=fadeIn"/>
-
-**© ANMOL GOLA | BUILT WITH CURIOSITY & CODE**
+<!-- CLOSING FOOTER -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer.svg" />
+  <img src="./assets/footer.svg" width="100%" alt="Exploring the universe of technology, one line of code at a time." />
+</picture>
 
 </div>
