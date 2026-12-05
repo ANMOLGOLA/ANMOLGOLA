@@ -9,6 +9,15 @@
 
 <br />
 
+<!-- TERMINAL ASCII WORDMARK -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/wordmark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/wordmark.svg" />
+  <img src="./assets/wordmark.svg" width="100%" alt="anmolgola@github: ~$ ./wordmark.sh --name — ANMOL GOLA" />
+</picture>
+
+<br />
+
 <!-- TYPING TELEMETRY LINE -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1100&color=22D3EE&center=true&vCenter=true&width=720&height=42&lines=AI+%26+Machine+Learning;Full+Stack+Development;Cloud+Computing;Building+AI-powered+applications;Exploring+Emerging+Technologies" />
