@@ -124,12 +124,16 @@
 ## 04 GitHub Universe
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ANMOLGOLA&theme=tokyonight" width="98%" alt="Anmol Gola GitHub Profile Overview & Contribution Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-city.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contribution-city.svg" />
+    <img src="./assets/contribution-city.svg" width="100%" alt="Anmol Gola — Animated 3D Contribution City" />
+  </picture>
 
-  <br />
+  <p><sub>Every building is a day — taller means more contributions. Auto-updated daily via GitHub Actions.</sub></p>
 
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ANMOLGOLA&theme=tokyonight" width="48%" alt="Anmol Gola GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ANMOLGOLA&theme=tokyonight" width="48%" alt="Anmol Gola Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ANMOLGOLA&theme=tokyonight" width="49%" alt="Anmol Gola GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ANMOLGOLA&theme=tokyonight" width="49%" alt="Anmol Gola Top Languages" />
 </div>
 
 <picture>
